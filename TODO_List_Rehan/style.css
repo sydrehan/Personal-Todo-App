@@ -56,7 +56,9 @@ h1 { margin: 0; font-size: 1.25rem; }
   border-radius: 10px;
   outline: none;
 }
-#category-select { padding: 9px 10px; border-radius: 10px; border: 1px solid #e6e9ec; background: transparent; color: inherit }
+.category-select-wrap {}
+#category-select { padding: 9px 10px; border-radius: 10px; border: 1px solid #e6e9ec; background: #fff; color: #0b1220 }
+#category-select option { color: #0b1220; background: #fff }
 #todo-input:focus { box-shadow: 0 6px 18px rgba(16,24,40,0.04); border-color: #d0d5dd; }
 
 .btn {
@@ -118,6 +120,10 @@ body.dark .todo-text, body.dark .todo-meta, body.dark .todo-cat { color: var(--a
 body.dark .page-footer { color: rgba(255,255,255,0.6); }
 /* edit select style */
 .edit-select { margin-left:8px; padding:6px 8px; border-radius:8px; }
+
+/* Ensure select options are readable in dark mode by using white background and dark text */
+body.dark #category-select, body.dark .edit-select { color: #0b1220; background: #fff; border-color: #25303a }
+body.dark #category-select option, body.dark .edit-select option { color: #0b1220; background: #fff }
 
 
 
