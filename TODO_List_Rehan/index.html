@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Todo List</title>
+  <meta name="description" content="Minimal Todo app with plain HTML, CSS and vanilla JavaScript.">
+  <!-- Data-URI favicon (broad compatibility) -->
+  <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%23ffffff'/><circle cx='32' cy='32' r='28' fill='%23f3f4f6'/><path d='M20 34l6 6 18-18' fill='none' stroke='%231f2937' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/></svg>" type="image/svg+xml">
+  <!-- Fallback to file SVG -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <div class="title-row">
+        <div>
+          <h1 id="app-title">Personal Todo List</h1>
+          <p class="subtitle">A focused, minimal task list</p>
+        </div>
+        <div class="theme-toggle-wrap">
+          <button id="theme-toggle" aria-label="Toggle dark mode" class="btn ghost">Dark</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="input-row">
+        <form id="todo-form" class="todo-form" aria-label="Add new todo">
+          <input id="todo-input" type="text" name="todo" placeholder="Add a new task..." autocomplete="off" aria-label="Todo text">
+          <select id="category-select" aria-label="Category">
+            <option value="Personal">Personal</option>
+            <option value="Work">Work</option>
+            <option value="Study">Study</option>
+            <option value="Other">Other</option>
+          </select>
+          <button type="submit" class="btn primary">Add</button>
+        </form>
+      </div>
+
+      <div class="search-row">
+        <input id="search-input" type="search" placeholder="Search tasks..." aria-label="Search tasks">
+      </div>
+
+      <div class="counters">
+        <div>Total: <span id="counter-total">0</span></div>
+        <div>Completed: <span id="counter-completed">0</span></div>
+        <div>Remaining: <span id="counter-remaining">0</span></div>
+      </div>
+
+      <section class="list-section" aria-labelledby="app-title">
+        <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+      </section>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <small>Created and developed by Rehan Raza – sydrehanraza@gmail.com</small>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
