@@ -88,7 +88,8 @@ h1 { margin: 0; font-size: 1.25rem; }
 .todo-text.completed ~ .todo-meta { opacity: 0.7 }
 .actions { display: flex; gap: 8px; align-items: center; }
 
-.edit-input { padding: 6px 8px; border-radius: 8px; border: 1px solid #e6e9ec; font-size: 0.95rem; }
+.edit-input { padding: 6px 8px; border-radius: 8px; border: 1px solid #e6e9ec; font-size: 0.95rem; color: var(--accent); background: transparent; }
+.edit-select { padding: 6px 8px; border-radius: 8px; border: 1px solid #e6e9ec; color: var(--accent); background: transparent; }
 
 .search-row { margin-top: 12px; }
 #search-input { width: 100%; max-width: 520px; padding: 8px 10px; border-radius: 10px; border: 1px solid #e6e9ec }
@@ -108,6 +109,8 @@ body.dark .card { box-shadow: 0 6px 18px rgba(0,0,0,0.5) }
 body.dark .btn.primary { background: var(--accent); color: #061018 }
 body.dark .btn.ghost { border-color: rgba(255,255,255,0.04); color: var(--accent); }
 body.dark .todo-item { border-color: rgba(255,255,255,0.04); }
+/* Ensure edit controls are readable in both themes */
+input, select, .edit-input, #search-input { color: var(--accent); }
 body.dark input, body.dark select, body.dark .edit-input, body.dark #search-input { color: var(--accent); }
 body.dark input::placeholder, body.dark #search-input::placeholder { color: rgba(255,255,255,0.45); }
 body.dark .todo-text, body.dark .todo-meta, body.dark .todo-cat { color: var(--accent); }
